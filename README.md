@@ -8,6 +8,8 @@ I'm an applied AI engineer and former CTO. I build AI agents and LLM infrastruct
 
 [testslot](https://github.com/jerrydboonstra/testslot) lets people, agents and CI jobs share one machine for their test suites: each run waits for free cpus before it starts. It also works for one account on one laptop. It's public and MIT-licensed.
 
+[tackroom](https://github.com/jerrydboonstra/tackroom) gives scripts and agents one way to ask for a secret, whichever password manager holds it. 1Password and Proton Pass are built in. `tackroom run` gives a secret to one command and masks it in the output. It's public and Apache-2.0 licensed.
+
 I'm building [Cat Herder](https://jerryboonstra.com/work/cat-herder/), git-backed capture, coordination and review for work spread across coding agents. The alpha is invite-only and the repository is private.
 
 I co-founded [CalmTrader](https://jerryboonstra.com/work/calmtrader/), an agentic investment-research platform. Before that I co-founded [ResumeFactory.ai](https://jerryboonstra.com/work/resumefactory/), an LLM resume-tailoring platform used by hundreds of people. I architected the product and its infrastructure and wrote nearly all of the backend and most of the infrastructure. We shut it down in January 2026. At [ObexMetrics](https://jerryboonstra.com/work/obexmetrics/), a SaaS platform for data scientists' ML workflows, I was co-founder and CTO, built the multi-user EDA assistant and implemented the platform with the development team. My co-founder architected the full stack and the MLOps core.
